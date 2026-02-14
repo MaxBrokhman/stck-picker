@@ -9,7 +9,7 @@ import { pickBestCompany } from './tasks/pickBestCompany';
 
 const team = new Team({
   name: 'Stock Picking Team',
-  agents: [trendingCompanyFinder, financialResearcher, stockPicker, manager],
+  agents: [trendingCompanyFinder, financialResearcher, stockPicker],
   tasks: [findTrendingCompanies, researchTrendingCompanies, pickBestCompany],
   inputs: {
     sector: 'AI'
